@@ -23,24 +23,24 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#6B1330">
 <link rel="preload" href="/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   /* Caratteri ospitati sul sito (nessuna richiesta a Google Fonts). Licenza SIL OFL 1.1 */
   @font-face{ font-family:'Fraunces'; font-style:normal; font-display:swap; font-weight:100 900; src:url('/fonts/fraunces-latin-opsz-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
   @font-face{ font-family:'Fraunces'; font-style:italic; font-display:swap; font-weight:100 900; src:url('/fonts/fraunces-latin-opsz-italic.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face{ font-family:'Public Sans'; font-style:normal; font-display:swap; font-weight:100 900; src:url('/fonts/public-sans-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face{ font-family:'Nunito Sans'; font-style:normal; font-display:swap; font-weight:200 1000; src:url('/fonts/nunito-sans-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 </style>
 <style>
 
   :root{
     --cream: #F7F1EE;
     --cream-2: #F1E7E3;
-    --blush: #F0D9DE;
+    --blush: #E8C6D0;
     --ink: #2A1016;
     --ink-soft: #5A3A42;
     --burgundy: #6B1330;
     --burgundy-deep: #4A0D22;
-    --fuchsia: #A62A5C;
+    --fuchsia: #CF1A6C;
     --fuchsia-soft: #C25C82;
     --line: rgba(107, 19, 48, 0.16);
     --gold: #B98A4E;
@@ -56,7 +56,7 @@
     margin:0;
     background: var(--cream);
     color: var(--ink);
-    font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     font-size: 16.5px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
@@ -108,7 +108,7 @@
   .brand-text{ line-height: 1.05; }
   .brand-text small{
     display:block;
-    font-family:'Public Sans', sans-serif;
+    font-family:'Nunito Sans', sans-serif;
     font-size: 0.62rem;
     color: var(--ink-soft);
     letter-spacing: 0.06em;
@@ -171,7 +171,7 @@
   .site-menu a.menu-cta{
     margin:16px 0 0; border:0; text-align:center; width:auto; align-self:flex-start;
     background:var(--burgundy); color:var(--cream); border-radius:999px; padding:13px 26px;
-    font-family:'Public Sans',sans-serif; font-size:0.95rem; font-weight:500; max-width:none;
+    font-family:'Nunito Sans',sans-serif; font-size:0.95rem; font-weight:500; max-width:none;
   }
   .site-menu a.menu-cta:hover{ background:var(--fuchsia); color:var(--cream); }
   @media (max-width:600px){
@@ -230,7 +230,7 @@
   .hero p.lede{
     margin-top: 22px;
     max-width: 46ch;
-    font-size: 0.96rem;
+    font-size: 1.12rem;
     color: var(--ink-soft);
   }
   .hero-actions{
@@ -315,7 +315,6 @@
   }
 
   #metodo .section-head, #prima-visita .section-head, #faq .section-head{ max-width:none; }
-  #metodo .section-head h2, #prima-visita .section-head h2, #faq .section-head h2{ white-space:nowrap; font-size:clamp(1.1rem, 5.2vw, 2.5rem); }
   #metodo .section-head p, #prima-visita .section-head p, #faq .section-head p{ max-width:46ch; }
 
   /* ---------- Services ---------- */
@@ -339,7 +338,7 @@
   .service .num{
     font-family:'Fraunces', serif;
     font-style: italic;
-    color: var(--fuchsia-soft);
+    color: var(--fuchsia);
     font-size: 0.95rem;
   }
   .service h3{
@@ -360,7 +359,7 @@
   }
   .approach .section-head h2, .approach .section-head p{ color: var(--cream); }
   .approach .section-head p{ color: rgba(247,241,238,0.72); }
-  .approach .section-head .kicker{ color: #D97AA0; }
+  .approach .section-head .kicker{ color: var(--blush); }
   .approach-grid{
     display:grid;
     grid-template-columns: repeat(2, 1fr);
@@ -400,7 +399,6 @@
 
   /* ---------- Consigli ---------- */
   #consigli .section-head{ max-width:none; }
-  #consigli .section-head h2{ white-space:nowrap; font-size:clamp(1.1rem, 5.2vw, 2.5rem); }
   #consigli .section-head p{ max-width:56ch; }
   .tips-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
   .tip{ background:var(--cream-2); border:1px solid var(--line); border-radius:18px; padding:26px 24px; }
@@ -411,7 +409,6 @@
 
   /* ---------- Lo studio ---------- */
   #studio .section-head{ max-width:none; }
-  #studio .section-head h2{ white-space:nowrap; font-size:clamp(1.1rem, 5.2vw, 2.5rem); }
   #studio .section-head p{ max-width:56ch; }
   .studio-grid{ display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:18px; }
   .studio-shot{ position:relative; margin:0; border-radius:20px; overflow:hidden; background:var(--cream-2); height:clamp(300px, 40vw, 460px); }
@@ -773,20 +770,6 @@
   header .menu-toggle span{ background: var(--cream); }
   header .menu-toggle:hover{ background: rgba(247,241,238,0.12); }
 
-  /* ---------- Logo sulla sfera della hero ---------- */
-  .hero-logo{
-    position:absolute;
-    width: 210px;
-    height:auto;
-    top: 230px;
-    right: calc(355px - 6%);
-    transform: translate(50%, -50%);
-    opacity: 0.92;
-    z-index:0;
-    pointer-events:none;
-  }
-  @media (max-width: 1240px){ .hero-logo{ width: 150px; right: 28px; transform: translate(0, -50%); } }
-  @media (max-width: 760px){ .hero-logo{ display:none; } }
 
   /* ---------- Sfondi alternati tra le sezioni ---------- */
   #team, #recensioni, #bambini, #dove-siamo{ background: #EAD5D9; }
@@ -840,7 +823,7 @@
   /* ---------- Prima e dopo ---------- */
   .cases{ background: var(--burgundy-deep); color: var(--cream); }
   .cases h2{ color: var(--cream); }
-  .cases .kicker{ color: #D97AA0; }
+  .cases .kicker{ color: var(--blush); }
   .cases .section-head p{ color: rgba(247,241,238,0.78); }
   .ba-list{ display:grid; gap: 44px; }
   .ba{ margin:0; }
@@ -881,7 +864,7 @@
   .ba-intere .ba-pair .ba-img img{ height:auto !important; object-fit: contain; }
   @media (max-width: 760px){ .ba-intere .ba-pair{ grid-template-columns: 1fr !important; } }
 
-  .ba-sub{ display:block; margin-top:4px; font-family:'Public Sans',sans-serif; font-size:0.86rem; color: rgba(247,241,238,0.7); line-height:1.5; }
+  .ba-sub{ display:block; margin-top:4px; font-family:'Nunito Sans',sans-serif; font-size:0.86rem; color: rgba(247,241,238,0.7); line-height:1.5; }
 
   /* Caso a tre foto: si allarga la foto sotto il cursore (o toccata), come nello studio */
   .ba-pair[data-grow]{ display:flex !important; }
@@ -910,13 +893,13 @@
   .ba-pair .ba-img img{ object-position: 50% 45%; }
   .ba figcaption{ text-align: left; }
 
-  .ba-more-btn{ background: var(--cream); color: var(--burgundy-deep); border:0; border-radius:999px; padding:15px 30px; font:600 0.98rem 'Public Sans',sans-serif; cursor:pointer; transition: background .2s ease, transform .2s ease; }
+  .ba-more-btn{ background: var(--cream); color: var(--burgundy-deep); border:0; border-radius:999px; padding:15px 30px; font:600 0.98rem 'Nunito Sans',sans-serif; cursor:pointer; transition: background .2s ease, transform .2s ease; }
   .ba-more-btn:hover{ background:#fff; transform: translateY(-2px); }
   .casi-overlay{ position:fixed; inset:0; z-index:320; background: rgba(20,6,10,0.72); backdrop-filter: blur(4px); overflow-y:auto; padding: env(safe-area-inset-top, 0px) 14px 14px; overscroll-behavior: contain; }
   .casi-overlay:not([hidden]){ display:block; }
   .casi-panel{ position:relative; max-width: 1000px; margin: 22px auto 40px; background: var(--burgundy-deep); color: var(--cream); border-radius: 24px; padding: 44px clamp(18px, 4vw, 48px) 40px; box-shadow: 0 30px 70px -20px rgba(0,0,0,0.6); animation: panel-drop 0.28s cubic-bezier(.2,.8,.2,1) both; }
   .casi-panel h2{ color: var(--cream); font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin: 6px 0 10px; }
-  .casi-panel .kicker{ color: #D97AA0; }
+  .casi-panel .kicker{ color: var(--blush); }
   .casi-intro{ color: rgba(247,241,238,0.78); margin: 0 0 30px; max-width: 60ch; }
   .casi-close{ position: sticky; top: 14px; float:right; margin: -26px -14px 0 0; width:42px; height:42px; border-radius:50%; border:1px solid rgba(247,241,238,0.35); background: var(--burgundy-deep); color: var(--cream); font-size:1.5rem; line-height:1; cursor:pointer; z-index:2; }
   .casi-close:hover{ background: var(--burgundy); }
@@ -981,6 +964,25 @@
     .visit-steps{ grid-template-columns:1fr; }
     .urgent .wrap{ flex-direction:column; align-items:flex-start; }
   }
+
+  /* ---------- Foto di Elke nella hero ---------- */
+  @media (min-width: 901px){ .hero-grid{ grid-template-columns: 1.4fr 0.6fr; } .hero h1{ font-size: clamp(2.8rem, 4.6vw, 4.1rem); } }
+  .hero-photo{ position:relative; justify-self:end; width:100%; max-width:400px; aspect-ratio:4/5; border-radius:32px; overflow:hidden; box-shadow:0 30px 60px -25px rgba(74,13,34,0.45); }
+  .hero-photo img{ width:100%; height:100%; object-fit:cover; object-position:50% 18%; display:block; }
+  @media (max-width: 900px){ .hero-photo{ justify-self:start; max-width:none; aspect-ratio:4/3; border-radius:24px; } }
+
+  /* ---------- Header mobile: Prenota al posto dei social ---------- */
+  @media (max-width: 600px){
+    header .social-links{ display:none; }
+    header .nav-cta{ display:inline-flex; padding:9px 16px; font-size:0.85rem; }
+  }
+  header .nav-cta, .brand-text{ white-space:nowrap; }
+  header .nav-cta{ gap:0.28em; }
+  @media (max-width: 380px){
+    .nav{ padding-left:16px; padding-right:16px; }
+    .nav > div:last-child{ gap:10px !important; }
+    .nav-cta-extra{ display:none; }
+  }
   /* ---------- Privacy dropdown panel ---------- */
   .privacy-overlay{
     position: fixed;
@@ -1035,7 +1037,7 @@
     border-top: 1px solid var(--line);
     padding-top: 14px;
   }
-  .cred-icon{ font-size: 1.2rem; line-height:1.3; }
+  .cred-icon{ flex-shrink:0; color: var(--fuchsia); margin-top:1px; }
   .credential-item strong{
     display:block;
     font-family:'Fraunces', serif;
@@ -1079,7 +1081,7 @@
 .review-more-btn { align-self: flex-start; margin-top: 8px; padding: 0; background: none; border: 0; font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--fuchsia); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .review-more-btn:hover { color: var(--burgundy); }
 #recensioni .reviews-actions { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: center; margin-top: 18px; }
-#recensioni .reviews-open { font: 600 0.98rem "Public Sans", sans-serif; cursor: pointer; background: var(--burgundy); color: var(--cream); border: 0; padding: 15px 30px; border-radius: 999px; transition: background .2s, transform .2s; }
+#recensioni .reviews-open { font: 600 0.98rem "Nunito Sans", sans-serif; cursor: pointer; background: var(--burgundy); color: var(--cream); border: 0; padding: 15px 30px; border-radius: 999px; transition: background .2s, transform .2s; }
 #recensioni .reviews-open:hover { background: var(--burgundy-deep); transform: translateY(-2px); }
 #recensioni .reviews-google { color: var(--burgundy); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 700px) { #recensioni .reviews-grid, .reviews-overlay .reviews-grid { columns: 1; } }
@@ -1152,9 +1154,6 @@
     html.anim .visit-steps li.rv::before{ transform:scale(.4); opacity:0; transition:transform .6s cubic-bezier(.34,1.56,.64,1) calc(var(--d,0s) + .25s), opacity .4s ease calc(var(--d,0s) + .25s); }
     html.anim .visit-steps li.rv.in::before{ transform:none; opacity:1; }
 
-    /* Logo grande nell'hero: entra in dissolvenza */
-    .hero-logo{ animation:logo-in 1.4s cubic-bezier(.2,.8,.2,1) .25s both; }
-    @keyframes logo-in{ from{ opacity:0; filter:blur(6px); } to{ opacity:1; filter:none; } }
 
     /* Hero: la parola in corsivo si "accende" dopo il titolo */
     .hero h1 em{ display:inline-block; animation:em-in 1s cubic-bezier(.2,.8,.2,1) .45s both; }
@@ -1193,7 +1192,7 @@
           <svg width="16" height="16" viewBox="-2 -1 28 26" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
         </a>
       </div>
-      <a class="nav-cta" href="#contatti">Prenota visita</a>
+      <a class="nav-cta" href="#contatti">Prenota<span class="nav-cta-extra"> visita</span></a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="site-menu">
         <span></span><span></span><span></span>
       </button>
@@ -1218,15 +1217,17 @@
 </header>
 
 <section class="hero">
-  <img class="hero-logo" src="img/logo-hero.webp" alt="" aria-hidden="true">
   <div class="wrap hero-grid">
     <div>
       <h1>Il tuo sorriso,<br><em>con la massima cura</em></h1>
-      <p class="lede">Un sorriso si cura negli anni, non in un appuntamento. Sono Elke Bonci, e accompagno i miei pazienti passo dopo passo, verso un sorriso perfetto.</p>
+      <p class="lede">Un sorriso si cura negli anni, non in un appuntamento. Sono Elke Bonci, e accompagno i miei pazienti passo dopo passo, verso un sorriso sano, che resti tuo.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="#contatti">Prenota una visita</a>
         <a class="btn-ghost" href="#servizi">Scopri i trattamenti</a>
       </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/elke-studio.webp" alt="La dottoressa Elke Bonci sorridente nel suo studio" width="760" height="1013" fetchpriority="high" decoding="async">
     </div>
   </div>
 </section>
@@ -1393,7 +1394,6 @@
       <p class="quote">"Il paziente con me sa che gli propongo solo quello che è davvero necessario, mai qualcosa in più."</p>
       <p class="bio">Ogni giorno mi muove la passione per il mio lavoro e il rapporto di fiducia con chi si siede sulla mia poltrona. Perdere un dente, o anche solo un po' di tessuto sano, è per me qualcosa da evitare: l'estrazione è una strada senza ritorno, quindi cerco in ogni modo di rimandarla e di salvare ciò che si può salvare. Ti spiego ogni cosa con calma, con immagini e con casi già seguiti, e ti affido anche qualche "compito a casa": la salute della bocca si costruisce insieme, giorno dopo giorno.</p>
       <div class="who">
-        <div class="who-dot">E</div>
         <div>
           <strong>Dott.ssa Elke Bonci</strong>
           <span>Odontoiatra, specializzata in parodontologia — Vomero, Napoli</span>
@@ -1402,25 +1402,25 @@
 
       <div class="credentials">
         <div class="credential-item">
-          <span class="cred-icon">🎓</span>
+          <svg class="cred-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.3V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.7"/><path d="M22 9.5V15"/></svg>
           <div>
             <strong>Laurea in Odontoiatria e Protesi Dentaria</strong>
           </div>
         </div>
         <div class="credential-item">
-          <span class="cred-icon">🦷</span>
+          <svg class="cred-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.2C10.6 4.8 8.6 4 6.8 4.4 4.3 5 3.2 7.6 3.8 10.3c.4 1.8 1.4 3 1.8 4.9.5 2.4.8 5 2.3 5 1.6 0 1.6-4.4 4.1-4.4s2.5 4.4 4.1 4.4c1.5 0 1.8-2.6 2.3-5 .4-1.9 1.4-3.1 1.8-4.9.6-2.7-.5-5.3-3-5.9-1.8-.4-3.8.4-5.2 1.8z"/></svg>
           <div>
             <strong>Master in Parodontologia Chirurgica, Implantoprotesi Integrata e Rigenerazione Ossea</strong>
           </div>
         </div>
         <div class="credential-item">
-          <span class="cred-icon">✨</span>
+          <svg class="cred-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.9 10.1 20.5 12 13.9 13.9 12 20.5 10.1 13.9 3.5 12 10.1 10.1z"/></svg>
           <div>
             <strong>Corso di Perfezionamento in Restauri Diretti ed Indiretti</strong>
           </div>
         </div>
         <div class="credential-item">
-          <span class="cred-icon">📷</span>
+          <svg class="cred-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13.3" r="3.4"/></svg>
           <div>
             <strong>Diagnosi digitale</strong>
             <span>Scanner intraorale e documentazione fotografica in ogni visita</span>
@@ -1465,8 +1465,8 @@
     <div class="ba-list">
       <figure class="ba ba-split">
         <div class="ba-img" style="--ar:1400/875">
-          <img src="casi/faccette-dopo-prima.webp" alt="Faccette in composito: a sinistra dopo, a destra prima" loading="lazy" width="1400" height="875">
-          <span class="ba-tag ba-tag-after">Dopo</span><span class="ba-tag ba-tag-r">Prima</span>
+          <img src="casi/faccette-prima-dopo.webp" alt="Faccette in composito: a sinistra prima, a destra dopo" loading="lazy" width="1400" height="875">
+          <span class="ba-tag">Prima</span><span class="ba-tag ba-tag-after ba-tag-r">Dopo</span>
         </div>
         <figcaption>Faccette in composito</figcaption>
       </figure>
@@ -2096,8 +2096,8 @@
     <div class="ba-list">
         <figure class="ba ba-split">
           <div class="ba-img" style="--ar:1400/875">
-            <img src="casi/faccette-dopo-prima.webp" alt="Faccette in composito: a sinistra dopo, a destra prima" loading="lazy" width="1400" height="875">
-            <span class="ba-tag ba-tag-after">Dopo</span><span class="ba-tag ba-tag-r">Prima</span>
+            <img src="casi/faccette-prima-dopo.webp" alt="Faccette in composito: a sinistra prima, a destra dopo" loading="lazy" width="1400" height="875">
+            <span class="ba-tag">Prima</span><span class="ba-tag ba-tag-after ba-tag-r">Dopo</span>
           </div>
           <figcaption>Faccette in composito</figcaption>
         </figure>
